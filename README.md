@@ -92,5 +92,3 @@ This application is intended for educational and machine learning demonstration 
 ## Author
 
 Jasmine Fathina Hakim
-
-Information Systems — Institut Teknologi Sepuluh Nopember
